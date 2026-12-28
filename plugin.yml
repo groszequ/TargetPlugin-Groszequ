@@ -1,0 +1,8 @@
+name: TargetPlugin
+version: '1.1'
+main: pl.target.TargetPlugin
+api-version: '1.21.11'
+commands:
+  target:
+    description: Gra w targety
+    usage: /target [ustaw|usun|kolejka|mapa|start|stop|losuj|reset|wyklucz]
